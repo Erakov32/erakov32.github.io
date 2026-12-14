@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.erakov32.twa",
+        "sha256_cert_fingerprints": ["F1:27:B2:C5:B2:8B:F1:FD:02:6C:26:A2:F2:89:6E:EB:65:B5:35:AA:06:2B:05:AA:77:A0:87:8A:39:9E:51:D5"]
+      }
+    }]
